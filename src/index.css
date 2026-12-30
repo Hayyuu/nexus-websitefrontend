@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red: #D60000;
+  --color-yellow: #FFD60A;
+  --color-ink: #1F0A06;
+  --color-cream: #FFF8E6;
+  --color-sand: #FFE9A8;
+  --color-line: #EBD9A8;
+  --font-sans: 'Baloo 2', system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-cream font-sans text-ink; }
